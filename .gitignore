@@ -1,0 +1,17 @@
+# Evidencia privada local: no publicar banderas, contraseñas, cookies ni transcripciones crudas.
+05-Evidencias/privado/*
+!05-Evidencias/privado/.gitkeep
+
+# Claves, credenciales y artefactos sensibles.
+*.key
+*.pem
+id_rsa
+id_ed25519
+credentials*
+credenciales*
+banderas*
+*flags*
+access.log
+*.cookies
+*.cookie
+evil.php
